@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prerna Chawla | AR/VR Developer</title>
+  <meta name="description" content="Portfolio of Prerna Chawla — AR/VR Developer specializing in Unity3D and immersive XR experiences." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Aurora animated background -->
+  <canvas id="aurora-canvas"></canvas>
+
+  <!-- Custom sparkle cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+  <nav>
+    <a class="nav-logo" href="#hero">Prerna Chawla</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       HERO SECTION
+       ===================================================== -->
+  <section id="hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-inner container">
+
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <div class="hero-badge">✦ OPEN TO OPPORTUNITIES</div>
+
+        <h1 class="hero-name">
+          Prerna<br><span>Chawla</span>
+        </h1>
+
+        <!-- Typewriter -->
+        <p class="hero-tagline">
+          ◈ <span class="typed-text"></span><span class="cursor-blink">_</span>
+        </p>
+
+        <p class="hero-desc">
+          Results-driven AR/VR Developer with hands-on experience in <strong>Unity3D and C#</strong>,
+          specializing in immersive XR simulations across Meta Quest, DPVR, mobile, and WebGL platforms.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">Explore Work ✦</a>
+          <a class="btn btn-outline" href="#contact">Say Hello</a>
+          <a class="btn btn-rose" href="assets/Prerna_Chawla.pdf" target="_blank">Resume ↗</a>
+        </div>
+      </div>
+
+      <!-- Right: Orbital Solar System Photo -->
+      <div class="hero-photo-wrap">
+        <div class="orbital-system">
+          
+          <!-- Glowing Aura -->
+          <div class="orbital-aura"></div>
+
+          <!-- Orbit 1: Unity (Clockwise) -->
+          <div class="orbit-ring orbit-1">
+            <div class="orbit-planet planet-unity">
+              <span class="planet-icon">🎮</span>
+              <span class="planet-name">Unity</span>
+            </div>
+          </div>
+
+          <!-- Orbit 2: C# (Counter-Clockwise) -->
+          <div class="orbit-ring orbit-2">
+            <div class="orbit-planet planet-csharp">
+              <span class="planet-icon">⚙️</span>
+              <span class="planet-name">C#</span>
+            </div>
+          </div>
+
+          <!-- Orbit 3: VR (Clockwise) -->
+          <div class="orbit-ring orbit-3">
+            <div class="orbit-planet planet-vr">
+              <span class="planet-icon">🥽</span>
+              <span class="planet-name">VR</span>
+            </div>
+          </div>
+
+          <!-- Orbit 4: AR (Counter-Clockwise) -->
+          <div class="orbit-ring orbit-4">
+            <div class="orbit-planet planet-ar">
+              <span class="planet-icon">📱</span>
+              <span class="planet-name">AR</span>
+            </div>
+          </div>
+
+      <!-- Orbit 5: Experience (Clockwise) -->
+          <div class="orbit-ring orbit-5">
+            <div class="orbit-planet planet-exp">
+              <span class="planet-icon">✨</span>
+              <span class="planet-name"><span class="val" style="color: var(--neon-rose); font-weight: bold; font-size: 1.1rem; margin-right: 4px;">3+</span>Years XP</span>
+            </div>
+          </div>
+
+          <!-- Center Profile Photo -->
+          <div class="center-profile">
+            <img src="assets/Prerna.jpeg" alt="Prerna Chawla" class="profile-img" />
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       ABOUT / EDUCATION SECTION
+       ===================================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">01 ABOUT ME</div>
+        <h2 class="section-title">Who Am I?</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Left: Bio + Skills -->
+        <div class="reveal">
+          <p class="about-text">
+            I'm Prerna, an AR/VR Developer based in Hisar, Haryana with a passion for building
+            immersive, user-centric interactive worlds that push the boundaries of real-time XR technology.
+          </p>
+          <p class="about-text">
+            From architecting complex VR simulations at STEMROBO to building interactive AR solutions
+            at Umety — I bring strong technical depth in Unity3D, C#, and cross-platform XR deployment.
+          </p>
+
+          <div class="skills-wrap">
+            <div class="skills-label">// TECH STACK</div>
+            <div class="skills-chips">
+              <span class="chip chip-rose">Unity 2D/3D</span>
+              <span class="chip chip-rose">C#</span>
+              <span class="chip chip-violet">AR Core</span>
+              <span class="chip chip-violet">Vuforia</span>
+              <span class="chip chip-violet">Meta XR SDK</span>
+              <span class="chip chip-lav">Meta Quest</span>
+              <span class="chip chip-lav">DPVR</span>
+              <span class="chip chip-lav">WebGL</span>
+              <span class="chip chip-gold">Python</span>
+              <span class="chip chip-gold">Core Java</span>
+              <span class="chip chip-gold">Git / GitHub</span>
+              <span class="chip chip-gold">HTML / CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Education -->
+        <div class="reveal">
+          <div class="skills-label" style="margin-bottom:1.2rem">// EDUCATION</div>
+          <div class="edu-cards">
+
+            <div class="edu-card">
+              <div class="edu-degree">B.Tech — Computer Science Engineering</div>
+              <div class="edu-college">Guru Jambheshwar University of Science and Technology, Hisar</div>
+              <div class="edu-meta">2018 – 2022 &nbsp;|&nbsp; CGPA: <span>7.6</span></div>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-degree">Senior Secondary Education</div>
+              <div class="edu-college">Blooming Dales School, Hisar</div>
+              <div class="edu-meta">2017 – 2018 &nbsp;|&nbsp; Percentage: <span>75%</span></div>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-degree">Secondary Education</div>
+              <div class="edu-college">B St. Paul High School, Hisar</div>
+              <div class="edu-meta">2015 – 2016 &nbsp;|&nbsp; Percentage: <span>88%</span></div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       EXPERIENCE SECTION
+       ===================================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">02 EXPERIENCE</div>
+        <h2 class="section-title">Professional Journey</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline">
+        <!-- ---- JOB 1 — STEMROBO ---- -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div class="exp-role">VR Developer</div>
+              <div class="exp-period">Feb 2025 – Present</div>
+            </div>
+            <div class="exp-company">STEMROBO Technologies Pvt. Ltd. — Noida, IN</div>
+
+            <div class="exp-projects-label">// KEY CONTRIBUTIONS</div>
+            <div class="exp-project-list">
+              <div class="exp-proj-item">Developing immersive educational and industrial VR content using Unity engine for real-world training simulations.</div>
+              <div class="exp-proj-item">Collaborating on cross-platform deployment for various XR devices including Meta Quest and DPVR headsets.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---- JOB 2 — UMETY ---- -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div class="exp-role">AR-VR Programmer</div>
+              <div class="exp-period">June 2023 – Feb 2025</div>
+            </div>
+            <div class="exp-company">Umety Pvt. Ltd. — Noida, IN</div>
+
+            <div class="exp-projects-label">// KEY CONTRIBUTIONS</div>
+            <div class="exp-project-list">
+              <div class="exp-proj-item">Architected interactive AR/VR solutions maintaining high-quality code standards across multiple client projects.</div>
+              <div class="exp-proj-item">Executed project goals based on client requirements and detailed technical specifications in agile workflows.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---- JOB 3 — VEATIVE LABS ---- -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div class="exp-role">Unity Trainee</div>
+              <div class="exp-period">Nov 2022 – May 2023</div>
+            </div>
+            <div class="exp-company">Veative Labs Pvt. Ltd. — Noida, IN</div>
+
+            <div class="exp-projects-label">// KEY CONTRIBUTIONS</div>
+            <div class="exp-project-list">
+              <div class="exp-proj-item">Gained hands-on experience in the Unity development lifecycle — scene setup, 3D environment building, and asset integration.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       PROJECTS SECTION
+       ===================================================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">03 PROJECTS</div>
+        <h2 class="section-title">Things I've Built</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- 🌟 FIX: Grid starts here to wrap ALL cards -->
+      <div class="projects-grid">
+
+        <!-- ============================================
+             PROJECT CARD 1 — VR Educational App (STEMROBO)
+             ============================================ -->
+        <div class="project-card reveal">
+          <!-- Google Drive Embed — /preview disables download button -->
+          <div class="card-video">
+            <iframe
+              src="https://drive.google.com/file/d/1-6JY69BTinbmJmbDnC02bHHmitNtBrWc/preview"
+              allow="autoplay"
+              allowfullscreen
+              title="VR Educational App Preview">
+            </iframe>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="card-tag">UNITY 3D</span>
+              <span class="card-tag">VR</span>
+              <span class="card-tag">C#</span>
+              <span class="card-tag">STEMROBO Technologies Pvt Ltd, Noida</span>
+            </div>
+            <div class="card-title">VR Educational Experience</div>
+            <p class="card-desc">
+              An immersive VR simulation built for educational purposes at STEMROBO Technologies.
+              Designed to improve student engagement using real-time 3D environments and
+              interactive learning modules.
+            </p>
+            <div class="card-links">
+              <!-- Actual Working Button -->
+              <a href="https://drive.google.com/file/d/1-6JY69BTinbmJmbDnC02bHHmitNtBrWc/view" target="_blank" class="btn btn-primary" style="padding: 0.4rem 1.2rem; font-size: 0.75rem;">
+                Watch Video ✦
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================
+             PROJECT CARD 2 — VR App 2 (STEMROBO)
+             ============================================ -->
+        <div class="project-card reveal">
+          <div class="card-video">
+            <iframe
+              src="https://drive.google.com/file/d/1vtonqpHrqOY6mffg4TW4WVKaKGRj8_ry/preview"
+              allow="autoplay"
+              allowfullscreen
+              title="VR App 2 Preview">
+            </iframe>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="card-tag">UNITY 3D</span>
+              <span class="card-tag">VR</span>
+              <span class="card-tag">XR SDK</span>
+              <span class="card-tag">STEMROBO Technologies Pvt Ltd, Noida</span>
+            </div>
+            <div class="card-title">VR Interactive Simulation</div>
+            <p class="card-desc">
+              A second VR experience developed at STEMROBO — exploring immersive simulation
+              techniques with gesture-based interactions and optimized real-time rendering
+              for VR headsets.
+            </p>
+            <div class="card-links">
+              <!-- Actual Working Button -->
+              <a href="https://drive.google.com/file/d/1vtonqpHrqOY6mffg4TW4WVKaKGRj8_ry/view" target="_blank" class="btn btn-outline" style="padding: 0.4rem 1.2rem; font-size: 0.75rem;">
+                Watch Video ✦
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================
+             PROJECT CARD 3 — Face Recognition System
+             ============================================ -->
+        <div class="project-card reveal">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#1a0a2e,#200d3a);flex-direction:column;gap:0.6rem;">
+            <span style="font-size:3rem">🤖</span>
+            <span style="font-family:'Fira Code',monospace;font-size:0.65rem;color:#4a3a60">FACE RECOGNITION SYSTEM</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="card-tag">PYTHON</span>
+              <span class="card-tag">OPENCV</span>
+              <span class="card-tag">AUTOMATION</span>
+            </div>
+            <div class="card-title">Attendance Management System</div>
+            <p class="card-desc">
+              Automated presence marking and time-tracking system using facial recognition.
+              Built with Python and OpenCV to replace manual attendance processes.
+            </p>
+            <div class="card-links">
+              <span class="btn btn-outline" style="opacity:0.5;font-size:0.72rem;border-radius:20px;cursor:default">
+                🔒 Portfolio Exclusive
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- 🌟 End of projects-grid -->
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CERTIFICATIONS SECTION
+       ===================================================== -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">04 CERTIFICATIONS</div>
+        <h2 class="section-title">Credentials & Courses</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="cert-grid">
+        <!-- <div class="cert-card reveal" onclick="openLightbox('assets/certs/cert1.jpg')">
+          <div class="cert-icon">🥽</div>
+          <div class="cert-title">XR / VR Development Certificate</div>
+          <div class="cert-issuer">Add Issuer Name</div>
+          <div class="cert-year">2024</div>
+        </div> -->
+
+        <!-- <div class="cert-card reveal" onclick="openLightbox('assets/certs/cert2.jpg')">
+          <div class="cert-icon">🎮</div>
+          <div class="cert-title">Unity Developer Training</div>
+          <div class="cert-issuer">Add Issuer Name</div>
+          <div class="cert-year">2023</div>
+        </div> -->
+
+        <div class="cert-card reveal" onclick="openLightbox('assets/certs/cert1.jpg')">
+          <div class="cert-icon">☕</div>
+          <div class="cert-title">Training in Java</div>
+          <div class="cert-issuer">Trisect Institute, Noida</div>
+          <div class="cert-year">2022</div>
+        </div>
+
+        <!-- <div class="cert-card reveal" onclick="openLightbox('assets/certs/cert4.jpg')">
+          <div class="cert-icon">🌐</div>
+          <div class="cert-title">Advanced Web Designing</div>
+          <div class="cert-issuer">NIELIT, Kurukshetra</div>
+          <div class="cert-year">2022</div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CONTACT SECTION
+       ===================================================== -->
+  <section id="contact">
+    <div class="container">
+      <p class="contact-intro reveal">Let's <span>Connect</span></p>
+      <p class="contact-sub reveal">
+        Open to full-time roles, freelance projects, and exciting XR collaborations.
+      </p>
+
+      <div class="contact-links reveal">
+        
+        <!-- Email -->
+        <a class="social-btn" href="mailto:chawlaprerna19@gmail.com">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          Email
+        </a>
+        
+        <!-- LinkedIn -->
+        <a class="social-btn" href="https://linkedin.com/in/" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle>
+          </svg>
+          LinkedIn
+        </a>
+
+        <!-- GitHub (Apna link update zaroor karna) -->
+        <a class="social-btn" href="https://github.com/chawla-prerna" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+          GitHub
+        </a>
+
+        <!-- Phone -->
+        <a class="social-btn" href="tel:+919053298295">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          Call
+        </a>
+
+        <!-- WhatsApp -->
+        <a class="social-btn" href="https://wa.me/919053298295" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          WhatsApp
+        </a>
+
+      </div>
+
+      <footer>
+        <span>© <span id="footer-year"></span> Prerna Chawla. Built with HTML, CSS & JS.</span>
+        <span style="color:var(--neon-rose);font-family:'Fira Code',monospace;">✦ HISAR, HARYANA</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       LIGHTBOX
+       ===================================================== -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <img id="lightbox-img" src="" alt="Certificate" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
